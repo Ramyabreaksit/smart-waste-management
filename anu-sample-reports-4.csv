@@ -1,0 +1,11 @@
+id,reportedBy,area,landmark,description,wasteType,status,date
+1001,Ravi Kumar,Anna Nagar,Near Bus Stop,"Garbage bin overflowing for three days, bad smell.",Household,Reported,2026-12-08
+1002,Priya S,Gandhi Road,Opposite Temple Street,Plastic bottles and covers dumped on the roadside.,Plastic,In Progress,2026-12-08
+1003,Arun M,Market Area,Behind Fish Market,Mixed waste piled up near the market gate.,Other,Collected,2026-12-09
+1004,Divya R,Lake Road,Park Main Gate,Broken bricks and cement bags left on the footpath.,Construction,Reported,2026-12-10
+1005,Karthik P,Railway Colony,Near Level Crossing,Household waste thrown in an open empty plot.,Household,In Progress,2026-12-10
+1006,Meena V,School Street,Opposite Govt School,Plastic waste blocking the drain in front of school.,Plastic,Collected,2026-12-11
+1007,Suresh B,Bus Stand Road,Near Tea Shop,Garbage not collected from our street for a week.,Household,Reported,2026-12-12
+1008,Lakshmi N,Temple Road,East Gate,Old furniture and mattress dumped on the road side.,Other,Collected,2026-12-13
+1009,Vignesh T,Industrial Estate,Near Water Tank,Construction debris blocking the road since Monday.,Construction,In Progress,2026-12-14
+1010,Anitha K,Nehru Nagar,Near Community Hall,Plastic and household waste burning near the hall.,Plastic,Reported,2026-12-15
