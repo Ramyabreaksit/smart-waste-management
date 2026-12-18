@@ -1,4 +1,4 @@
-<img width="1888" height="984" alt="admin dashboard 3" src="https://github.com/user-attachments/assets/ecbaf4d7-b84e-4ecc-a672-ce8210ef43b1" /><img width="1899" height="909" alt="my reports" src="https://github.com/user-attachments/assets/283acc16-1ee6-4009-925a-d0d49fec0146" /># Smart Waste Management System
+# Smart Waste Management System
 
 A full-stack MERN web application that allows citizens to report uncollected waste in their area and track cleanup progress, while enabling administrators to monitor, filter, and update report statuses in real time.
 
