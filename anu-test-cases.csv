@@ -1,20 +1,20 @@
 No,Test Case,Expected Result,Actual Result,Pass/Fail
-1,Register with all valid details,Account is created,,
-2,Register with empty fields,Validation message is shown,,
-3,Register with an already used email,Error message is shown,,
-4,Login with correct email and password,User is logged in,,
-5,Login with wrong password,Login is rejected,,
-6,Submit a report with all valid details,Report is saved with status Reported,,
-7,Submit a report with empty Area or Landmark,Validation message is shown,,
-8,Enter a description under 10 characters,Validation message is shown,,
-9,User opens My Reports,Only own reports are shown,,
-10,User edits a report with status Reported,Changes are saved,,
-11,User views an In Progress or Collected report,Edit and Delete are not available,,
-12,User deletes a report with status Reported,Report is removed,,
-13,Admin opens Admin Dashboard,All reports and status counts are shown,,
-14,Admin filters by status,Only reports with that status are shown,,
-15,Admin changes status Reported to In Progress to Collected,New status is saved and shown to the user,,
-16,Admin deletes a report,Report is removed,,
-17,Normal user opens the Admin Dashboard page,Access is blocked,,
-18,Open My Reports without logging in,Redirected to Login,,
-19,Click Logout,User is logged out,,
+1,Register with all valid details,Account is created,Account created and login page opened,pass
+2,Register with empty fields,Validation message is shown,validation message shown,pass
+3,Register with an already used email,Error message is shown,Error message shown,pass
+4,Login with correct email and password,User is logged in,User logged in and Dashboard opened,pass
+5,Login with wrong password,Login is rejected,login rejected with error message,pass
+6,Submit a report with all valid details,Report is saved with status Reported,report saved with status reported,pass
+7,Submit a report with empty Area or Landmark,Validation message is shown,validation message shown,pass
+8,Enter a description under 10 characters,Validation message is shown,validation message shown,pass
+9,User opens My Reports,Only own reports are shown,only own reports shown,pass
+10,User edits a report with status Reported,Changes are saved,changes saved,pass
+11,User views an In Progress or Collected report,Edit and Delete are not available,Edit and delete buttons not shown,pass
+12,User deletes a report with status Reported,Report is removed,report removed from list,pass
+13,Admin opens Admin Dashboard,All reports and status counts are shown,All reports and status counts are shown,pass
+14,Admin filters by status,Only reports with that status are shown,only reports with that status are shown,pass
+15,Admin changes status Reported to In Progress to Collected,New status is saved and shown to the user,New status is saved andshown to the user,pass
+16,Admin deletes a report,Report is removed,report is removed,pass
+17,Normal user opens the Admin Dashboard page,Access is blocked,access is blocked,pass
+18,Open My Reports without logging in,Redirected to Login,Redirected to login,pass
+19,Click Logout,User is logged out,user is logged out,pass
